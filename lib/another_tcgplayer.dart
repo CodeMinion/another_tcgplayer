@@ -23,13 +23,13 @@ class TcgPlayerClient {
   TcgPlayerClient(
       {required String publicKey,
       required String privateKey,
-      String baseUrl = "api.tcgplayer.com"})
+      String baseUrl = "api.tcgplayer.com", bool? secured})
       : _baseUrl = baseUrl,
         _publicKey = publicKey,
         _privateKey = privateKey {
-    _authService = AuthService(baseUrl: baseUrl, secure: _secured);
-    _catalogService = CatalogService(baseUrl: _baseUrl, secure: _secured);
-    _pricingService = PricingService(baseUrl: _baseUrl, secure: _secured);
+    _authService = AuthService(baseUrl: baseUrl, secure: secured ?? _secured);
+    _catalogService = CatalogService(baseUrl: _baseUrl, secure: secured ?? _secured);
+    _pricingService = PricingService(baseUrl: _baseUrl, secure: secured ?? _secured);
   }
 
   Future<AccessToken> authorize() async {
