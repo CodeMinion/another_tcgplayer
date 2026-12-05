@@ -2,6 +2,10 @@
 //import 'package:another_tcgplayer/catalog/catalog_dto.dart';
 //import 'package:another_tcgplayer/common/common.dart';
 //import 'package:another_tcgplayer/pricing/pricing_dto.dart';
+import 'package:another_tcgplayer/another_tcgplayer.dart';
+import 'package:another_tcgplayer/auth/auth_dto.dart';
+import 'package:another_tcgplayer/catalog/catalog_dto.dart';
+import 'package:another_tcgplayer/common/common.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 //import 'package:another_tcgplayer/another_tcgplayer.dart';
@@ -9,21 +13,22 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   test('adds one to input values', () async {
 
-    //String publicKey = "";
-    //String privateKey = "";
+    String publicKey = "";
+    String privateKey = "";
 
-    //final client = TcgPlayerClient(publicKey: publicKey, privateKey: privateKey);
+    final client = TcgPlayerClient(publicKey: publicKey, privateKey: privateKey);
 
-    //AccessToken token = await client.authorize();
+    AccessToken token = await client.authorize();
     //print ("Token: $token");
 
+    // Magic: The Gathering has a categoryId of 1.
     //TcgPlayerPage<ProductCategoryDto> response = await client.listAllCategories();
     //print(response);
 
     //List<ProductCategoryDto> response = await client.getCategoryDetails(categoryIds:[1,24]);
     //print(response);
 
-    //List<CategorySearchManifestDto> response = await client.getCategorySearchManifest(categoryId: 24);
+    //List<CategorySearchManifestDto> response = await client.getCategorySearchManifest(categoryId: 1);
     //print(response);
 
     /*

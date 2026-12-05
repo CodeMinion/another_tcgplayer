@@ -1,6 +1,6 @@
 name: another_tcgplayer
 description: Flutter package for the TCG Player APIs .
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/CodeMinion/another_tcgplayer
 
 environment:
